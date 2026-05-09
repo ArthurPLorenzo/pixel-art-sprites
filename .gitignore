@@ -1,0 +1,12 @@
+# ignore everything by default
+*
+
+# track only scripts and generated mago sprites
+!.gitignore
+!gerar_mago.py
+!gerar_gif.py
+!sprite sheet/
+!sprite sheet/mago_idle.png
+!sprite sheet/mago_idle.gif
+!sprite sheet/mago_idle_64.gif
+!sprite sheet/mago_idle_128.gif
